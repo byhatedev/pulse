@@ -9,6 +9,10 @@ The dashboard shows host and OS information, uptime, overall CPU utilization,
 memory use, and space used on each mounted disk. Readings refresh once a
 second. CPU usage appears after the first interval.
 
+The CPU sparkline shows up to 60 recent samples on a fixed 0–100% scale.
+Utilization turns amber at 75% and red at 90%. Set `NO_COLOR=1` for monochrome
+output. CPU and memory stack below 66 columns. The minimum view is 30×4.
+
 Use the up and down arrows to scroll when the dashboard exceeds the terminal
 height. Press `q`, `Esc`, or `Ctrl+C` to quit and restore the terminal.
 
